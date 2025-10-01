@@ -1,0 +1,59 @@
+--🔹 Customer Insights
+
+--1.Find the top 10 customers with the highest total account balance across all accounts.
+
+--2.Identify customers who have more than 3 accounts in the bank.
+
+--3.Find customers who opened an account in the last 6 months.
+
+--4.Segment customers by average balance range (e.g., <10k, 10k–50k, >50k).
+
+--5.Identify dormant customers (no transactions in the last 1 year).
+
+--🔹 Transaction Analytics
+
+--6.Find the most common transaction type per branch.
+
+--7.Calculate the monthly transaction volume (number & total value) for the last 2 years.
+
+--8.Find accounts with suspicious activity (e.g., >10 transactions in one day).
+
+--9.Detect customers who withdraw more than they deposit in the last year.
+
+--10.Find the largest single transaction per account.
+
+--🔹 Fraud Detection & Risk
+
+--11.Identify fraudulent transactions and their percentage per branch.
+
+--12.Find customers with repeated fraudulent transactions (more than 2 flagged).
+
+--13.Find ATMs with the highest fraud rate.
+
+--14.Detect suspicious transfers (same amount transferred multiple times in a short window).
+
+--15.Find high-risk customers (fraud + unusual activity patterns).
+
+--🔹 ATM Usage
+
+--16.Find the top 5 busiest ATMs (by number of transactions).
+
+--17.Calculate the average withdrawal amount per ATM.
+
+--18.Identify ATMs with low usage (<10 transactions per week).
+
+--19.Find peak hours of ATM usage (hourly distribution).
+
+--20.Compare ATM vs. Online vs. Cash transactions percentage.
+
+--🔹 Branch & Employee Performance
+
+--21.Rank branches by total deposits and total withdrawals.
+
+--22.Find the branch with the highest number of active accounts.
+
+--23.Identify employees who manage customers with the highest total balances.
+
+--24.Compare average transaction amount across branches.
+
+--25.Find the top-performing branch (highest revenue from transaction fees, e.g., assume 0.2% fee per transaction).
