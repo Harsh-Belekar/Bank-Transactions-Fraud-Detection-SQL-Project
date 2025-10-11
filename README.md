@@ -6,6 +6,14 @@ A **real-world inspired SQL case study** showcasing my ability to **analyze fina
 🔹 Solved **25+ advanced SQL problems** (ETL, reporting, fraud detection, optimization)  
 🔹 Delivered **business insights** on customer segmentation, fraud %, branch performance, and channel usage  
 
+![SQL](https://img.shields.io/badge/Language-SQL-blue)
+![Database](https://img.shields.io/badge/Database-PostgreSQL-green)
+![Focus](https://img.shields.io/badge/Focus-Data_Analysis-orange)
+![Feature](https://img.shields.io/badge/Feature-Fraud_Detection-red)
+![ETL](https://img.shields.io/badge/Process-ETL-yellow)
+![Queries](https://img.shields.io/badge/Queries-Advanced_SQL-purple)
+![Tool](https://img.shields.io/badge/Tool-dbdiagram.io-lightgrey)
+
 ---
 
 ## 🎯 Project Objectives
