@@ -6,13 +6,7 @@ A **real-world inspired SQL case study** showcasing my ability to **analyze fina
 🔹 Solved **25+ advanced SQL problems** (ETL, reporting, fraud detection, optimization)  
 🔹 Delivered **business insights** on customer segmentation, fraud %, branch performance, and channel usage  
 
-![SQL](https://img.shields.io/badge/Language-SQL-blue)
-![Database](https://img.shields.io/badge/Database-PostgreSQL-green)
-![Focus](https://img.shields.io/badge/Focus-Data_Analysis-orange)
-![Feature](https://img.shields.io/badge/Feature-Fraud_Detection-red)
-![ETL](https://img.shields.io/badge/Process-ETL-yellow)
-![Queries](https://img.shields.io/badge/Queries-Advanced_SQL-purple)
-![Tool](https://img.shields.io/badge/Tool-dbdiagram.io-lightgrey)
+![SQL](https://img.shields.io/badge/Language-SQL-blue) ![Database](https://img.shields.io/badge/Database-PostgreSQL-green) ![Focus](https://img.shields.io/badge/Focus-Data_Analysis-orange) ![Feature](https://img.shields.io/badge/Feature-Fraud_Detection-red) ![ETL](https://img.shields.io/badge/Process-ETL-yellow) ![Queries](https://img.shields.io/badge/Queries-Advanced_SQL-purple) ![Tool](https://img.shields.io/badge/Tool-dbdiagram.io-lightgrey)
 
 ---
 
@@ -38,14 +32,21 @@ A **real-world inspired SQL case study** showcasing my ability to **analyze fina
 
 ## 📂 Project Structure
 ```
-├── create_table_query.sql    # Database schema
-├── problems.txt              # 25 advanced business questions
-├── solutions.txt             # SQL solutions + explanations
-├── Bank_data.zip             # Contains 8 CSV datasets (80K+ records)
-├── images/
-│ ├── ER_Diagram.png          # Schema diagram
-│ └── output.png              # Query + output example
-└── README.md                 # Project documentation
+├── README.md                      → Project documentation
+│
+├── Data/ 
+│    └── Bank_data.zip             → Contains 8 CSV datasets (80K+ records)
+│
+├── Docs/ 
+│    └── problems.txt              → List of analysis questions
+│
+├── SQL/
+│    ├── Create_table_query.sql    → SQL schema for creating tables  
+│    └── solutions.sql             → All SQL analysis queries
+│
+└── images/
+    ├── ER_Diagram.png             → Schema diagram
+    └── Output.png                 → Query Output example
 ```
 
 ---
